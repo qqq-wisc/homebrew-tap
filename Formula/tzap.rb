@@ -1,25 +1,25 @@
 class Tzap < Formula
   desc "A super fast, Rust-based optimizer for large Clifford+T circuits"
   homepage "https://github.com/qqq-wisc/tzap"
-  version "0.8.0"
+  version "0.8.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/qqq-wisc/tzap/releases/download/v0.8.0/tzap-opt-aarch64-apple-darwin.tar.xz"
-      sha256 "db17cb3f4d2fc755910df237ddcfc9131b3c5262b7e80760c6d6a058b2ee00c1"
+      url "https://github.com/qqq-wisc/tzap/releases/download/v0.8.1/tzap-opt-aarch64-apple-darwin.tar.xz"
+      sha256 "c6c4f3583fba7752b4db907b63bc5b03950ffca49442f079eaafbae996414e52"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/qqq-wisc/tzap/releases/download/v0.8.0/tzap-opt-x86_64-apple-darwin.tar.xz"
-      sha256 "8cf4f99ac87f9f87c4498cf666ff42a63984a068007e938b0a8c4e4fb2190b26"
+      url "https://github.com/qqq-wisc/tzap/releases/download/v0.8.1/tzap-opt-x86_64-apple-darwin.tar.xz"
+      sha256 "8a80843f02408c068b2788ae6d5f376c43c570b0938a51c4dab5e487dc088300"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/qqq-wisc/tzap/releases/download/v0.8.0/tzap-opt-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "9f5204d4e858539ba4285e7b3562d3786a3730abb0620af04c88a73f8ff99eab"
+      url "https://github.com/qqq-wisc/tzap/releases/download/v0.8.1/tzap-opt-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "e87cf2c4492e00acb3af4b268102c0ef818867911048afb1a3504d000a0e52e1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/qqq-wisc/tzap/releases/download/v0.8.0/tzap-opt-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "eabd1919a31ea06a09e31745a99157ba4980e9516f9d1fa528d31ed4686c5a9f"
+      url "https://github.com/qqq-wisc/tzap/releases/download/v0.8.1/tzap-opt-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "9e34259a6820bc0da9c60b7c2cf1f3ac9e1ad0cda70998031dbab3cee345a1bd"
     end
   end
   license "Apache-2.0"
@@ -48,16 +48,16 @@ class Tzap < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "tzap"
+      bin.install "gen_hwb_like", "tzap"
     end
     if OS.mac? && Hardware::CPU.intel?
-      bin.install "tzap"
+      bin.install "gen_hwb_like", "tzap"
     end
     if OS.linux? && Hardware::CPU.arm?
-      bin.install "tzap"
+      bin.install "gen_hwb_like", "tzap"
     end
     if OS.linux? && Hardware::CPU.intel?
-      bin.install "tzap"
+      bin.install "gen_hwb_like", "tzap"
     end
 
     install_binary_aliases!
