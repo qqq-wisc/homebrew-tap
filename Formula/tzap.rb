@@ -1,25 +1,25 @@
 class Tzap < Formula
   desc "A super fast, Rust-based optimizer for large Clifford+T circuits"
   homepage "https://github.com/qqq-wisc/tzap"
-  version "0.8.1"
+  version "0.9.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/qqq-wisc/tzap/releases/download/v0.8.1/tzap-opt-aarch64-apple-darwin.tar.xz"
-      sha256 "c6c4f3583fba7752b4db907b63bc5b03950ffca49442f079eaafbae996414e52"
+      url "https://github.com/qqq-wisc/tzap/releases/download/v0.9.0/tzap-opt-aarch64-apple-darwin.tar.xz"
+      sha256 "79403aee96cc9e4ff7e3c5a8e5db06f2e582846569e895ce2d0344e35a6824f9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/qqq-wisc/tzap/releases/download/v0.8.1/tzap-opt-x86_64-apple-darwin.tar.xz"
-      sha256 "8a80843f02408c068b2788ae6d5f376c43c570b0938a51c4dab5e487dc088300"
+      url "https://github.com/qqq-wisc/tzap/releases/download/v0.9.0/tzap-opt-x86_64-apple-darwin.tar.xz"
+      sha256 "194467f94d7d8fbadc7e7c329ae9545f735c29ecdc4c8b86d61cc555d5d69122"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/qqq-wisc/tzap/releases/download/v0.8.1/tzap-opt-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e87cf2c4492e00acb3af4b268102c0ef818867911048afb1a3504d000a0e52e1"
+      url "https://github.com/qqq-wisc/tzap/releases/download/v0.9.0/tzap-opt-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "d1f108c81a9851d78321797cffe826d518c9f2988d11b6fb470203c7c12685b1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/qqq-wisc/tzap/releases/download/v0.8.1/tzap-opt-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "9e34259a6820bc0da9c60b7c2cf1f3ac9e1ad0cda70998031dbab3cee345a1bd"
+      url "https://github.com/qqq-wisc/tzap/releases/download/v0.9.0/tzap-opt-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "abe36a958a992a19e3169f328f763f1a550d04e9d857013fa7ff4f9fc9fb98b6"
     end
   end
   license "Apache-2.0"
